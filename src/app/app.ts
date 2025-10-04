@@ -5,7 +5,7 @@ import { CadastroCliente } from './pages/cliente/cadastro-cliente/cadastro-clien
 
 @Component({
   selector: 'app-root',
-  imports: [ LoginTemplate, CadastroCliente ],
+  imports: [ LoginTemplate, CadastroCliente, RouterOutlet ],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })
